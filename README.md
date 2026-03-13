@@ -1,0 +1,2 @@
+# qazaqgeo-learn
+qazaqgeo-learn
